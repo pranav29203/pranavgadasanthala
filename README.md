@@ -1,73 +1,113 @@
-# Hi, I'm Pranav Gadasanthala
+# Pranav Gadasanthala 🚀
 
-## Senior Java Developer | Full Stack Engineer | Cloud-Native Backend Developer
+**Senior Java Developer | Java 21/17 | Spring Boot | Microservices | AWS | Angular | Kafka**
 
-I am a Senior Java/J2EE Developer with 11+ years of experience designing, developing, and modernizing enterprise applications across banking, insurance, healthcare, retail, and telecom domains.
+I am a Senior Java/J2EE Developer with 11+ years of experience building enterprise-grade applications across banking, insurance, healthcare, retail, and telecom domains. I specialize in scalable backend systems, REST APIs, microservices, cloud-native applications, CI/CD automation, and full-stack development using Java, Spring Boot, Angular, AWS, Kafka, and modern DevOps practices.
 
-I specialize in building scalable backend systems, microservices, REST APIs, cloud-native applications, and full-stack solutions using Java, Spring Boot, Angular, AWS, Kafka, and modern DevOps practices.
+## 💼 Work Experience
 
----
+### Senior Java Developer | Bank of America
+*Aug 2022 – Present*
 
-## Professional Summary
+* Designed and developed enterprise-grade financial applications using Java 17/21, Spring Boot, Spring MVC, Spring Security, and Microservices Architecture.
+* Built RESTful APIs, distributed systems, and event-driven microservices using Spring Boot, Apache Kafka, and AWS services.
+* Developed Angular-based single-page applications with reusable components, reactive forms, services, directives, and responsive UI patterns.
+* Integrated AI/ML-enabled backend services using AWS SageMaker, Java microservices, Kafka streams, and enterprise data platforms.
+* Deployed containerized microservices using Docker, Kubernetes, OpenShift, AWS ECS, and Fargate.
+* Implemented CI/CD pipelines using Jenkins, AWS CodePipeline, CodeBuild, Git, and automated deployment strategies.
 
-- Strong experience in **Java 21, Java 17, Java 11, Core Java, J2EE, Spring Boot, Spring MVC, Spring Security, REST APIs, and Microservices**
-- Hands-on experience building **enterprise-grade financial, healthcare, insurance, retail, and telecom applications**
-- Experienced in developing **cloud-native applications on AWS** using EC2, Lambda, S3, RDS, ECS/Fargate, API Gateway, CloudWatch, Glue, Athena, EMR, SNS, SQS, and CloudFormation
-- Strong full-stack development experience with **Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, RxJS, and Reactive Forms**
-- Experience with **Kafka, ActiveMQ, event-driven architecture, asynchronous messaging, and distributed systems**
-- Strong database experience with **Oracle, PostgreSQL, MySQL, MongoDB, SQL, PL/SQL, stored procedures, and query optimization**
-- Skilled in **CI/CD automation** using Jenkins, GitHub Actions, Bitbucket, AWS CodePipeline, CodeBuild, Maven, Gradle, Docker, and Kubernetes
-- Experience integrating **AI/ML-enabled backend services** using AWS SageMaker, GitHub Copilot, Claude, and ChatGPT for workflow automation and predictive analytics
-- Strong production support experience with **Splunk, Log4j, Spring Actuator, CloudWatch, JMX, ELK Stack, JProfiler, and VisualVM**
-- Comfortable working in Agile/Scrum environments with sprint planning, code reviews, mentoring, and cross-functional collaboration
+### Full Stack Java Developer | FM Global
+*Dec 2020 – Jul 2022*
 
----
+* Built enterprise applications using Java 11, Spring Boot, Spring MVC, Hibernate, Angular, and Microservices Architecture.
+* Developed cloud-native applications on AWS using EC2, Lambda, S3, RDS, API Gateway, CloudWatch, SNS, SQS, and CloudFormation.
+* Implemented event-driven communication using Apache Kafka, ActiveMQ, Spring Cloud, and REST APIs.
+* Created role-based dashboards and administrative portals using Angular, TypeScript, RxJS, HTML5, and CSS3.
+* Improved application observability using Splunk, Log4j, AWS CloudWatch, JProfiler, and VisualVM.
 
-## Tech Stack
+### Full Stack Java Developer | State of Indiana
+*Aug 2018 – Nov 2020*
 
-### Programming Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+* Developed enterprise applications using Java 8, Spring Boot, Spring MVC, Hibernate, Angular, and REST APIs.
+* Built workflow automation services using Spring Boot, PostgreSQL, Redis, and REST APIs.
+* Integrated Angular front-end applications with secure Spring Boot microservices through JSON-based REST communication.
+* Developed CI/CD pipelines using Jenkins, Bitbucket, Gradle, and Git.
+* Optimized SQL queries, stored procedures, functions, and transaction management solutions using PostgreSQL and MySQL.
 
-### Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Framework-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge)
+### Senior Java Developer | Cigna Healthcare
+*Apr 2017 – Jul 2018*
 
-### Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+* Designed high-performance batch processing systems using Spring Batch and Java multithreading.
+* Implemented Kafka-based asynchronous processing for ETL workflows.
+* Developed Angular directives, pipes, and reusable UI components.
+* Automated builds, testing, and deployments using Jenkins and Apache Tomcat.
+* Troubleshot production issues and improved application scalability.
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+### Java Developer | The Kroger Co.
+*Oct 2015 – Mar 2017*
 
-### Messaging & Data
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+* Developed web applications using Java, Spring MVC, JSP, JSTL, HTML, CSS, JavaScript, jQuery, and Bootstrap.
+* Built RESTful APIs and backend services using Spring Boot, Spring Security, Node.js, and Kafka.
+* Optimized MySQL queries for business logic implementation and application performance.
+* Implemented CI/CD automation using Jenkins, GitHub Actions, Bitbucket, Maven, SonarQube, Nexus, Docker, and AWS CodePipeline.
 
----
+### Java Developer | Verizon
+*Feb 2014 – Sep 2015*
 
-## Core Expertise
+* Developed server-side components using Java Servlets, JSP, Spring MVC, and DAO design patterns.
+* Integrated JavaScript, jQuery, and AJAX for client-side validation and dynamic content updates.
+* Implemented authentication, authorization, input validation, and secure coding practices.
+* Participated in debugging, performance tuning, code reviews, and application maintenance.
 
-```text
-Java 21 / Java 17 / Java 11
-Spring Boot / Spring MVC / Spring Security
-REST APIs / Microservices / Distributed Systems
-Angular / TypeScript / JavaScript / HTML5 / CSS3
-AWS Cloud / Docker / Kubernetes / ECS / Fargate
-Kafka / ActiveMQ / Event-Driven Architecture
-Oracle / PostgreSQL / MySQL / MongoDB
-CI/CD / Jenkins / GitHub Actions / AWS CodePipeline
-AI-Enabled Backend Services / AWS SageMaker Integrations
-Monitoring / Logging / Troubleshooting / Production Support
+## 🛠️ Technical Skills
+
+* **Languages:** Java 21, Java 17, Java 11, Java 8, JavaScript, TypeScript, SQL, PL/SQL
+* **Backend:** Spring Boot, Spring MVC, Spring Security, J2EE, Hibernate, Spring Data JPA, REST APIs, Microservices
+* **Frontend:** Angular, AngularJS, TypeScript, JavaScript, HTML5, CSS3, Bootstrap, RxJS, Reactive Forms
+* **Cloud:** AWS EC2, Lambda, S3, RDS, ECS, Fargate, API Gateway, CloudWatch, Glue, Athena, EMR, SNS, SQS, CloudFormation
+* **Messaging:** Apache Kafka, ActiveMQ, Event-Driven Architecture, Asynchronous Messaging
+* **Databases:** Oracle, PostgreSQL, MySQL, MongoDB
+* **DevOps:** Docker, Kubernetes, OpenShift, Jenkins, GitHub Actions, Bitbucket, AWS CodePipeline, CodeBuild, Maven, Gradle
+* **Monitoring:** Splunk, Log4j, Spring Actuator, AWS CloudWatch, JMX, ELK Stack, JProfiler, VisualVM
+* **AI/ML Tools:** AWS SageMaker, GitHub Copilot, Claude, ChatGPT
+* **Practices:** Agile/Scrum, CI/CD, TDD, BDD, Code Reviews, Production Support, Performance Tuning
+
+## 🚀 Featured Projects
+
+* **AI-Enabled Workflow Orchestration Platform**  
+  Java 21, Spring Boot, PostgreSQL, AWS SageMaker, Kafka  
+  Designed backend services for intelligent task routing, predictive analytics, exception handling, and enterprise workflow automation.
+
+* **Financial Transaction Processing Microservices**  
+  Java 17, Spring Boot, Kafka, AWS, PostgreSQL  
+  Built event-driven microservices and REST APIs for real-time financial transaction processing and analytics.
+
+* **Cloud-Native Enterprise Platform**  
+  Java, Spring Boot, AWS Lambda, S3, RDS, API Gateway, CloudFormation  
+  Developed scalable cloud-native services using AWS serverless and container-based architecture.
+
+* **Angular Admin Dashboard**  
+  Angular, TypeScript, RxJS, REST APIs, Spring Boot  
+  Built role-based dashboards and administrative portals with reusable components, routing, lazy loading, and reactive forms.
+
+* **Batch Processing & ETL System**  
+  Spring Batch, Java Multithreading, Kafka, Jenkins  
+  Designed batch processing workflows with task executors, retry mechanisms, and asynchronous Kafka-based processing.
+
+## 📌 GitHub Focus Areas
+
+* Java backend development
+* Spring Boot microservices
+* REST API design
+* AWS cloud-native applications
+* Kafka event-driven systems
+* Angular full-stack development
+* CI/CD automation
+* AI-enabled enterprise workflows
+* Legacy application modernization
+
+## 📫 Connect With Me
+
+* **LinkedIn:** [linkedin.com/in/pranavgadasanthala](https://www.linkedin.com/in/pranavgadasanthala)
+* **GitHub:** [github.com/pranav29203](https://github.com/pranav29203)
+* **Email:** pranavgadasanthala@gmail.com
